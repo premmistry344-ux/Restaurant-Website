@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Taste Restaurant</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#111;
+    color:#fff;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    position:fixed;
+    width:100%;
+    padding:20px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h1{
+    color:#ffb400;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffb400;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+}
+
+.hero h2{
+    font-size:60px;
+    color:#ffb400;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.btn{
+    padding:12px 30px;
+    background:#ffb400;
+    border:none;
+    color:black;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* ===== ABOUT ===== */
+.section{
+    padding:100px 80px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:40px;
+    margin-bottom:40px;
+    color:#ffb400;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* ===== MENU ===== */
+.menu-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1c1c1c;
+    padding:20px;
+    border-radius:10px;
+    transition:0.4s;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0 10px;
+    color:#ffb400;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(255,180,0,0.3);
+}
+
+/* ===== CONTACT ===== */
+.contact form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact input, 
+.contact textarea{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    outline:none;
+}
+
+.contact button{
+    padding:12px;
+    background:#ffb400;
+    border:none;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#000;
+    padding:20px;
+    text-align:center;
+    font-size:14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    nav{
+        padding:20px 30px;
+    }
+    .hero h2{
+        font-size:40px;
+    }
+    .section{
+        padding:80px 30px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>RoyalTaste</h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h2>Welcome to Royal Taste</h2>
+        <p>Delicious Food | Premium Experience</p>
+        <button class="btn">Book Table</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+    <h2>About Us</h2>
+    <p>
+        Royal Taste Restaurant offers a premium dining experience with 
+        world-class chefs and fresh ingredients. We bring you authentic 
+        flavors with modern presentation.
+    </p>
+</section>
+
+<!-- MENU -->
+<section class="section" id="menu">
+    <h2>Our Special Menu</h2>
+    <div class="menu-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+            <h3>Grilled Steak</h3>
+            <p>Juicy grilled steak with special herbs and sauces.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+            <h3>Fresh Salad</h3>
+            <p>Healthy and fresh vegetables with signature dressing.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://jawnsicooked.com/wp-content/uploads/2022/11/Spicy-italian-sausage-pasta-24-scaled.jpg">
+            <h3>Italian Pasta</h3>
+            <p>Authentic Italian pasta with rich creamy sauce.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    ©️ 2026 Royal Taste Restaurant | All Rights Reserved
+</footer>
+
+</body>
+</html>
